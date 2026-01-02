@@ -1,0 +1,365 @@
+/* =========================
+   RESET
+   ========================= */
+   * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BODY (DEFAULT)
+   ========================= */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    min-height: 100vh;
+}
+
+/* =========================
+   SIGNUP & LOGIN (UNCHANGED)
+   ========================= */
+
+/* Center forms ONLY for auth pages */
+.auth-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Common form styling */
+form {
+    background: #ffffff;
+    padding: 30px 35px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 10px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Headings */
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333333;
+}
+
+/* Labels */
+label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333333;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-top: 6px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+
+/* Input focus */
+input:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+/* Buttons (auth) */
+form button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: #4f46e5;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Button hover */
+form button:hover {
+    background: #4338ca;
+}
+
+/* Auth links */
+form p {
+    text-align: center;
+    margin-top: 15px;
+}
+
+form a {
+    color: #4f46e5;
+    text-decoration: none;
+}
+
+form a:hover {
+    text-decoration: underline;
+}
+/* =========================
+   LIKEUP BRAND
+   ========================= */
+   .logo {
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 1.5px;
+    background: linear-gradient(90deg, #facc15, #f97316);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* =========================
+   TOP BAR (HOMEPAGE & PROFILE)
+   ========================= */
+.top-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    z-index: 1000;
+}
+
+.top-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.top-left .greeting {
+    font-weight: 600;
+    color: #374151;
+}
+
+.top-left .nav a {
+    margin-right: 15px;
+    font-weight: 600;
+    color: #111827;
+    text-decoration: none;
+}
+
+.top-left .nav a:hover {
+    color: #4f46e5;
+}
+
+.top-center {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.balance {
+    background: linear-gradient(135deg, #111827, #1f2933);
+    color: #facc15;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.top-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.top-right button {
+    width: auto;
+    padding: 8px 18px;
+    background: #4f46e5;
+    border-radius: 6px;
+    border: none;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.top-right button:hover {
+    background: #4338ca;
+}
+
+/* Hamburger menu */
+.hamburger-menu {
+    position: relative;
+}
+
+.hamburger-menu #menuContent {
+    display: none;
+    position: absolute;
+    top: 40px;
+    right: 0;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    padding: 10px 0;
+    min-width: 180px;
+    z-index: 1001;
+    flex-direction: column;
+}
+
+.hamburger-menu #menuContent a {
+    display: block;
+    padding: 10px 20px;
+    color: #111827;
+    text-decoration: none;
+}
+
+.hamburger-menu #menuContent a:hover {
+    background: #f3f4f6;
+}
+
+/* =========================
+   MAIN CONTENT (HOMEPAGE & PROFILE)
+   ========================= */
+.main-content {
+    margin-top: 110px;
+    padding: 40px;
+}
+
+.intro {
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    text-align: center;
+    color: #ffffff;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* =========================
+   MACHINE / CARD SECTION
+   ========================= */
+.machine-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    position: relative;
+}
+
+.card::before {
+    content: "⛏";
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    opacity: 0.15;
+}
+
+.price {
+    font-weight: 800;
+    margin-top: 10px;
+}
+
+.return {
+    color: #16a34a;
+    font-weight: 700;
+    margin: 10px 0;
+}
+
+.card button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #facc15, #f97316);
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: linear-gradient(135deg, #fbbf24, #ea580c);
+}
+
+/* =========================
+   PROFILE / ACCOUNT SETTINGS
+   ========================= */
+.profile-form-section form {
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+.profile-form-section input {
+    margin-bottom: 15px;
+}
+
+.profile-actions {
+    max-width: 500px;
+    margin: 20px auto;
+    display: flex;
+    gap: 20px;
+}
+
+.profile-actions button {
+    flex: 1;
+    padding: 12px;
+    font-weight: 700;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    color: #ffffff;
+    transition: 0.3s;
+}
+
+.profile-actions button:hover {
+    background: linear-gradient(135deg, #4338ca, #6b21a8);
+}
+
+/* =========================
+   FOOTER
+   ========================= */
+footer.footer {
+    margin-top: 60px;
+    padding: 25px;
+    background: #111827;
+    color: #ffffff;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer.footer a {
+    color: #facc15;
+    text-decoration: none;
+}
+
+footer.footer a:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   RESPONSIVE
+   ========================= */
+@media (max-width: 768px) {
+    .top-center {
+        display: none;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .profile-actions {
+        flex-direction: column;
+    }
+
+    .machine-grid {
+        grid-template-columns: 1fr;
+    }
+}

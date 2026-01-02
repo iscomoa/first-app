@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Likeup - Deposit Funds</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <body class="auth-page"></body>
+
+    <!-- Top Bar / Header -->
+    <header class="top-bar">
+        <div class="top-left">
+            <span id="greeting">Hi, User</span>
+        </div>
+
+        <div class="top-center">
+            <div class="balance-container">
+                <span id="balance" data-value="5000">5000</span>
+                <button id="toggleBalance">👁</button>
+            </div>
+        </div>
+
+        <div class="top-right">
+            <button id="logoutBtn">Logout</button>
+            <div class="hamburger-menu">
+                <button id="menuBtn">☰</button>
+                <div id="menuContent" class="menu-content">
+                    <a href="homepage.html">Dashboard</a>
+                    <a href="history.html">Transaction History</a>
+                    <a href="profile.html">Profile</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-title">
+        <h1>Deposit Funds</h1>
+    </section>
+
+    <!-- Deposit Form -->
+    <section class="content-section">
+        <form id="depositForm">
+            <p>Enter the details of your deposit to fund your account.</p>
+
+            <label for="depositAmount">Amount to Deposit</label><br>
+            <input type="number" id="depositAmount" name="depositAmount" required><br><br>
+
+            <label for="paymentMethod">Payment Method</label><br>
+            <select id="paymentMethod" name="paymentMethod" required>
+                <option value="">Select Method</option>
+                <option value="bank">Bank Transfer</option>
+                <option value="card">Card Payment</option>
+                <option value="wallet">Digital Wallet</option>
+            </select><br><br>
+
+            <label for="transactionId">Transaction ID / Reference</label><br>
+            <input type="text" id="transactionId" name="transactionId"><br><br>
+
+            <button type="submit" id="depositBtn">Submit Deposit</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Likeup. All rights reserved.</p>
+        <p>Contact us: <a href="mailto:support@likeup.com">ameliagrace0790@gmail.com</a></p>
+        <p>About: Likeup is a secure platform for earning from virtual mining machines.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Likeup - Profile / Account Settings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Bar / Header -->
+    <header class="top-bar">
+        <div class="top-left">
+            <span id="greeting">Hi, User</span>
+        </div>
+
+        <div class="top-center">
+            <div class="balance-container">
+                <span id="balance" data-value="5000">5000</span>
+                <button id="toggleBalance">👁</button>
+            </div>
+        </div>
+
+        <div class="top-right">
+            <button id="logoutBtn">Logout</button>
+            <!-- Hamburger Menu -->
+            <div class="hamburger-menu">
+                <button id="menuBtn">☰</button>
+                <div id="menuContent" class="menu-content">
+                    <a href="homepage.html">Dashboard</a>
+                    <a href="history.html">Transaction History</a>
+                    <a href="mailto:support@likeup.com">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-title">
+        <h1>Profile / Account Settings</h1>
+    </section>
+
+    <!-- User Account Stats -->
+    <section class="account-stats">
+        <h2>Account Stats</h2>
+        <p>Total Balance: <span id="totalBalance">5000</span></p>
+        <p>Total Machines Purchased: <span id="totalMachines">3</span></p>
+        <p>Total Daily Returns Claimed: <span id="totalReturns">1200</span></p>
+    </section>
+
+    <!-- Profile Form -->
+    <section class="profile-form-section">
+        <form id="profileForm">
+            <label for="firstnameInput">First Name</label><br>
+            <input type="text" id="firstnameInput" name="firstname" required><br><br>
+
+            <label for="surnameInput">Surname</label><br>
+            <input type="text" id="surnameInput" name="surname" required><br><br>
+
+            <label for="emailInput">Email</label><br>
+            <input type="email" id="emailInput" name="email" required><br><br>
+
+            <label for="phoneInput">Phone Number</label><br>
+            <input type="tel" id="phoneInput" name="phone" required><br><br>
+
+            <label for="passwordInput">Password</label><br>
+            <input type="password" id="passwordInput" name="password" placeholder="Leave blank to keep current password"><br><br>
+
+            <button type="submit" id="saveProfileBtn">Save Changes</button>
+        </form>
+        <!-- Profile Form -->
+<section class="profile-form-section">
+        <form id="profileForm">
+            <label for="firstnameInput">First Name</label><br>
+            <input type="text" id="firstnameInput" name="firstname" required><br><br>
+    
+            <label for="surnameInput">Surname</label><br>
+            <input type="text" id="surnameInput" name="surname" required><br><br>
+    
+            <label for="emailInput">Email</label><br>
+            <input type="email" id="emailInput" name="email" required><br><br>
+    
+            <label for="phoneInput">Phone Number</label><br>
+            <input type="tel" id="phoneInput" name="phone" required><br><br>
+    
+            <label for="passwordInput">Password</label><br>
+            <input type="password" id="passwordInput" name="password" placeholder="Leave blank to keep current password"><br><br>
+    
+            <!-- New Deposit & Withdraw Buttons -->
+            <div class="profile-actions">
+                <button type="button" onclick="location.href='deposit.html'">Deposit Funds</button>
+                <button type="button" onclick="location.href='withdrawal.html'">Withdraw Funds</button>
+            </div><br>
+    
+            <button type="submit" id="saveProfileBtn">Save Changes</button>
+        </form>
+    </section>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Likeup. All rights reserved.</p>
+        <p>Contact us: <a href="mailto:support@likeup.com">ameliagrace0790@gmail.com</a></p>
+        <p>About: Likeup is a secure platform for earning from virtual mining machines.</p>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>

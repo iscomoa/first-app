@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Likeup - Transaction History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Bar / Header -->
+    <header class="top-bar">
+        <div class="top-left">
+            <span id="greeting">Hi, User</span>
+        </div>
+
+        <div class="top-center">
+            <div class="balance-container">
+                <span id="balance" data-value="5000">5000</span>
+                <button id="toggleBalance">👁</button>
+            </div>
+        </div>
+
+        <div class="top-right">
+            <button id="logoutBtn">Logout</button>
+            <!-- Hamburger Menu -->
+            <div class="hamburger-menu">
+                <button id="menuBtn">☰</button>
+                <div id="menuContent" class="menu-content">
+                    <a href="homepage.html">Dashboard</a>
+                    <button id="profileBtn">Profile / Account Settings</button>
+                    <a href="mailto:support@likeup.com">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-title">
+        <h1>Transaction History</h1>
+    </section>
+
+    <!-- Filters / Search Section -->
+    <section class="filters">
+        <label for="filterDate">Filter by Date:</label>
+        <input type="date" id="filterDate">
+
+        <label for="filterMachine">Filter by Machine:</label>
+        <select id="filterMachine">
+            <option value="all">All Machines</option>
+            <option value="starter">Starter Miner</option>
+            <option value="advanced">Advanced Miner</option>
+            <option value="pro">Pro Miner</option>
+        </select>
+
+        <label for="searchInput">Search:</label>
+        <input type="text" id="searchInput" placeholder="Search transactions">
+    </section>
+
+    <!-- Transaction Table -->
+    <section class="transactions">
+        <table id="transactionsTable">
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Type</th>
+                    <th>Machine Name</th>
+                    <th>Amount Spent</th>
+                    <th>Daily Return</th>
+                    <th>Balance After</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- JS will populate rows dynamically -->
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Likeup. All rights reserved.</p>
+        <p>Contact us: <a href="mailto:support@likeup.com">ameliagrace0790@gmail.com</a></p>
+        <p>About: Likeup is a secure platform for earning from virtual mining machines.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

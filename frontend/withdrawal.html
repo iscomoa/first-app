@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Likeup - Withdrawal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <body class="auth-page"></body>
+
+    <!-- Top Bar / Header -->
+    <header class="top-bar">
+        <div class="top-left">
+            <span id="greeting">Hi, User</span>
+        </div>
+
+        <div class="top-center">
+            <div class="balance-container">
+                <span id="balance" data-value="5000">5000</span>
+                <button id="toggleBalance">👁</button>
+            </div>
+        </div>
+
+        <div class="top-right">
+            <button id="logoutBtn">Logout</button>
+            <div class="hamburger-menu">
+                <button id="menuBtn">☰</button>
+                <div id="menuContent" class="menu-content">
+                    <a href="homepage.html">Dashboard</a>
+                    <a href="history.html">Transaction History</a>
+                    <a href="profile.html">Profile</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-title">
+        <h1>Withdraw Funds</h1>
+    </section>
+
+    <!-- Withdrawal Form -->
+    <section class="content-section">
+        <form id="withdrawalForm">
+            <p>Enter your account details to request a withdrawal. Make sure your details are correct to avoid delays.</p>
+
+            <label for="accountName">Account Name</label><br>
+            <input type="text" id="accountName" name="accountName" required><br><br>
+
+            <label for="accountNumber">Account Number</label><br>
+            <input type="text" id="accountNumber" name="accountNumber" required><br><br>
+
+            <label for="bankName">Bank Name</label><br>
+            <input type="text" id="bankName" name="bankName" required><br><br>
+
+            <label for="withdrawAmount">Amount to Withdraw</label><br>
+            <input type="number" id="withdrawAmount" name="withdrawAmount" required><br><br>
+
+            <button type="submit" id="withdrawBtn">Request Withdrawal</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Likeup. All rights reserved.</p>
+        <p>Contact us: <a href="mailto:support@likeup.com">ameliagrace0790@gmail.com</a></p>
+        <p>About: Likeup is a secure platform for earning from virtual mining machines.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

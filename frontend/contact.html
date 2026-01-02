@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Likeup - Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Bar / Header -->
+    <header class="top-bar">
+        <div class="top-left">
+            <span id="greeting">Hi, User</span>
+        </div>
+
+        <div class="top-center">
+            <div class="balance-container">
+                <span id="balance" data-value="5000">5000</span>
+                <button id="toggleBalance">👁</button>
+            </div>
+        </div>
+
+        <div class="top-right">
+            <button id="logoutBtn">Logout</button>
+            <div class="hamburger-menu">
+                <button id="menuBtn">☰</button>
+                <div id="menuContent" class="menu-content">
+                    <a href="homepage.html">Dashboard</a>
+                    <a href="history.html">Transaction History</a>
+                    <a href="profile.html">Profile</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Title -->
+    <section class="page-title">
+        <h1>Contact Us</h1>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="content-section">
+        <form id="contactForm">
+            <label for="contactName">Name</label><br>
+            <input type="text" id="contactName" name="contactName" required><br><br>
+
+            <label for="contactEmail">Email</label><br>
+            <input type="email" id="contactEmail" name="contactEmail" required><br><br>
+
+            <label for="contactSubject">Subject</label><br>
+            <input type="text" id="contactSubject" name="contactSubject" required><br><br>
+
+            <label for="contactMessage">Message</label><br>
+            <textarea id="contactMessage" name="contactMessage" rows="5" required></textarea><br><br>
+
+            <button type="submit" id="sendContactBtn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Likeup. All rights reserved.</p>
+        <p>Contact us: <a href="mailto:support@likeup.com">ameliagrace0790@gmail.com</a></p>
+        <p>About: Likeup is a secure platform for earning from virtual mining machines.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

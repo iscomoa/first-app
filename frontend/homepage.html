@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Likeup - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Bar / Header -->
+    <header class="top-bar">
+        <div class="top-left">
+            <span id="greeting">Hi, User</span>
+        </div>
+
+        <div class="top-center">
+            <div class="balance-container">
+                <span id="balance" data-value="0">0</span>
+                <button id="toggleBalance">👁</button>
+            </div>
+        </div>
+
+        <div class="top-right">
+            <button id="logoutBtn">Logout</button>
+            <!-- Hamburger Menu -->
+            <div class="hamburger-menu">
+                <button id="menuBtn">☰</button>
+                <div id="menuContent" class="menu-content">
+                    <button id="transactionBtn">Transaction History</button>
+                    <button id="profileBtn">Profile / Account Settings</button>
+                    <a href="mailto:support@likeup.com">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Brand / Logo Text -->
+    <section class="brand-section">
+        <h1 class="logo">Likeup</h1>
+    </section>
+
+    <!-- Intro / Description -->
+    <section class="intro-section">
+        <p class="intro">
+            Likeup is a cutting-edge online mining platform where you can purchase virtual mining machines 
+            and earn daily returns. Choose a machine, watch your earnings grow, and claim your profits daily — 
+            all from a simple, secure, and intuitive dashboard.
+        </p>
+    </section>
+
+    <!-- Machine Cards Section -->
+    <section class="machines-section">
+        <div class="card">
+            <h3>Starter Miner</h3>
+            <p class="price">Price: ₦5,000</p>
+            <p class="return">Daily Return: ₦500</p>
+            <button class="buyBtn" data-price="5000" data-return="500">Buy</button>
+        </div>
+
+        <div class="card">
+            <h3>Advanced Miner</h3>
+            <p class="price">Price: ₦10,000</p>
+            <p class="return">Daily Return: ₦1,200</p>
+            <button class="buyBtn" data-price="10000" data-return="1200">Buy</button>
+        </div>
+
+        <div class="card">
+            <h3>Pro Miner</h3>
+            <p class="price">Price: ₦15,000</p>
+            <p class="return">Daily Return: ₦2,000</p>
+            <button class="buyBtn" data-price="15000" data-return="2000">Buy</button>
+        </div>
+    </section>
+
+    <!-- Claim Section -->
+    <section class="claim-section">
+        <h2>Claim Daily Returns</h2>
+        <p>Click the button below to claim your daily earnings and add them to your balance.</p>
+        <button id="claimBtn">Claim Now</button>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 Likeup. All rights reserved.</p>
+        <p>Contact us: <a href="mailto:support@likeup.com">ameliagrace0790@gmail.com</a></p>
+        <p>About: Likeup is a secure platform for earning from virtual mining machines.</p>
+    </footer>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
